@@ -2,6 +2,18 @@
 
 A small VBScript suite that keeps the log folder of a legacy Windows XP SP3 measurement station tidy and usable. It runs in the console via a `.bat` launcher, needs no installation, and works entirely with tools that ship with XP itself.
 
+  - [Background](#background)
+  - [What the suite does](#what-the-suite-does)
+  - [Why VBScript](#why-vbscript)
+  - [Requirements](#requirements)
+  - [Running](#running)
+    - [Interactive prompts (task 3)](#interactive-prompts-task-3)
+  - [Encoding notes](#encoding-notes)
+  - [Notes on .bag files](#notes-on-bag-files)
+  - [Troubleshooting](#troubleshooting)
+  - [Development and testing](#development-and-testing)
+  - [Known limitations](#known-limitations)
+
 ## Background
 
 The instrument writes each recording as a pair of files to `H:\kwrstcycle`:
@@ -92,7 +104,7 @@ Cyrillic output in the XP console is the delicate part of this setup:
 
 ## Development and testing
 
-The scripts were developed on a Linux laptop (NixOS) using Wine, against a copy of the log folder, with paths remapped to `Z:\...`. `wscript` under Wine was adequate for file operations, but `cscript` was too incomplete for the text-processing script, so all final verification was done on the XP machine itself.
+The scripts were developed with the help of GPT-4o on a Linux laptop (NixOS) using Wine, in May 2025, against a copy of the log folder, with paths remapped to `Z:\...`. `wscript` under Wine was adequate for file operations, but `cscript` was too incomplete for the text-processing script, so all final verification was done on the XP machine itself.
 
 ## Known limitations
 
